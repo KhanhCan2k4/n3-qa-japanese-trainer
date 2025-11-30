@@ -1,0 +1,7 @@
+{
+  "name": "N3 QA Japanese Trainer",
+  "description": "Practice N3 level Japanese for Software Testing Engineers with instant AI feedback on grammar and pronunciation.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
